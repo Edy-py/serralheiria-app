@@ -1,0 +1,1 @@
+# Classe Abstrata (Interface para Portões/Telhados)

@@ -1,0 +1,1 @@
+# Lógica paramétrica (Receitas dos Portões)
